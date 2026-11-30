@@ -2,12 +2,6 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=Shravanthi%20S&fontSize=42&fontColor=fff&animation=twinkling&fontAlignY=32&desc=Computer%20Science%20%7C%20Data%20%7C%20Software&descAlignY=55&descSize=16"/>
 
-<h3>
-Building with data, models and code.<br>
-Always learning, always exploring, and trying to build something useful.
-</h3>
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=17&duration=3000&pause=1000&color=8B5CF6&center=true&vCenter=true&width=600&lines=Always+learning.;Always+building.;Always+curious."/>
 
 <br><br>
 
@@ -80,10 +74,6 @@ Always learning, always exploring, and trying to build something useful.
 ---
 
 <div align="center">
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=15&duration=3000&pause=1000&color=8B5CF6&center=true&vCenter=true&width=500&lines=Keep+learning.;Keep+building.;Keep+curious."/>
-
-<br><br>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=footer"/>
 
