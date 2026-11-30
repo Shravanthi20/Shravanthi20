@@ -2,9 +2,6 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=Shravanthi%20S&fontSize=42&fontColor=fff&animation=twinkling&fontAlignY=32&desc=Computer%20Science%20%7C%20Data%20%7C%20Software&descAlignY=55&descSize=16"/>
 
-
-<br><br>
-
 <a href="https://www.linkedin.com/in/shravanthi-s/">
 <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
